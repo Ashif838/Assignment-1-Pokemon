@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokemon</title>
+    <link rel="stylesheet" href="assignment1.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <p id="hamburger">
+          <span><i class="ri-menu-line"></i></span>
+        </p>
+
+        <img id="pokelogo" src="./pokemontransparent.png" alt="image here" />
+
+        <p id="sun">
+          <span> <i class="ri-sun-line"></i></span>
+        </p>
+      </nav>
+    </header>
+
+    <!-- SECOND LAYER -->
+    <main>
+      <div class="top">
+        <div class="searchbox">
+          <i class="ri-search-line"></i>
+          <input
+            class="searchp"
+            type="text"
+            placeholder="Search for Pokemeon..."
+          />
+        </div>
+
+        <!-- RIGHT SIDE FILTER AND SORT -->
+
+        <p class="filters">
+          Filter by types (1)<i class="ri-arrow-down-s-line"></i>
+        </p>
+
+        <span id="sort"> <i class="ri-sort-desc"></i></span>
+      </div>
+
+      <!-- THIRD LAYER AND ALL FOUR CARDS -->
+      <section>
+        <div class="container">
+          <!-- MEOWSCARADA -->
+
+          <div class="box1">
+            <div id="gradient"></div>
+
+            <div class="num-parent">
+              <p id="num">#0908</p>
+
+              <span id="like1"> <i class="ri-heart-3-line"></i> </span>
+            </div>
+
+            <span class="leaf-t">
+              <img
+                width="40px"
+                src="./leaf.png-removebg-preview.png"
+                alt="image not found"
+              />
+            </span>
+
+            <img id="mewoscarada" src="./meowscarada.png" />
+
+            <h2>Meowscarada</h2>
+
+            <div class="bottom1">
+              <span id="grass">
+                <img
+                  id="leaf-b"
+                  width="20px"
+                  src="./leaf.png-removebg-preview.png"
+                  alt="image not found"
+                />GRASS</span
+              >
+
+              <p id="right-arrow"><i class="ri-arrow-right-line"></i></p>
+            </div>
+          </div>
+
+          <!-- PAWNIARD  -->
+
+          <div class="box2">
+            <div id="gradient2"></div>
+
+            <div class="num-parent2">
+              <p id="num2">#0624</p>
+
+              <span id="like2"> <i class="ri-heart-3-line"></i> </span>
+            </div>
+
+            <span class="darksteel-t">
+              <img
+                width="50px"
+                src="./darksteel.png-removebg-preview.png"
+                alt="image not found"
+              />
+            </span>
+
+            <img id="pawniard" src="./pawnicard624.png" />
+
+            <h2>Pawniard</h2>
+
+            <div class="bottom2">
+              <span id="darksteel">
+                <img
+                  id="darksteel-b"
+                  src="./darksteel.png-removebg-preview.png"
+                  alt="image not found"
+                />DARK/STEEL</span
+              >
+
+              <p id="right-arrow2"><i class="ri-arrow-right-line"></i></p>
+            </div>
+          </div>
+
+          <!-- HOUNDOOM -->
+
+          <div class="box3">
+            <div id="gradient3"></div>
+
+            <div class="num-parent3">
+              <p id="num">#0229</p>
+
+              <span id="like3"> <i class="ri-heart-3-line"></i> </span>
+            </div>
+
+            <span class="fire-t">
+              <img
+                width="20px"
+                src="./fire-removebg-preview.png"
+                alt="image not found"
+              />
+            </span>
+
+            <img id="houndoom" src="./houndoom229.png" />
+
+            <h2>Houndoom</h2>
+
+            <div class="bottom3">
+              <span id="fire">
+                <img
+                  id="fire-b"
+                  src="./fire-removebg-preview.png"
+                  alt="image not found"
+                />DARK/FIRE</span
+              >
+
+              <p id="right-arrow"><i class="ri-arrow-right-line"></i></p>
+            </div>
+          </div>
+
+          <!-- INKAY -->
+
+          <div class="box4">
+            <div id="gradient4"></div>
+
+            <div class="num-parent4">
+              <p id="num4">#0686</p>
+
+              <span id="like4"> <i class="ri-heart-3-line"></i> </span>
+            </div>
+
+            <span class="water-t">
+              <img
+                src="./waterdrop-removebg-preview.png"
+                alt="image not found"
+              />
+            </span>
+
+            <img id="inkay" src="./inkay686.png" />
+
+            <h2>Inkay</h2>
+
+            <div class="bottom4">
+              <span id="water">
+                <img
+                  id="water-b"
+                  src="./waterdrop-removebg-preview.png"
+                  alt="image not found"
+                />DARK/PSYCHIC</span
+              >
+
+              <p id="right-arrow"><i class="ri-arrow-right-line"></i></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOURTH LAYER  INFO SECTION-->
+
+      <section class="features">
+        <div class="container-b">
+          <div id="box1">
+            <div>
+              <img
+                src="./Pokeball--Streamline-Kameleon.svg"
+                alt="image not found"
+              />
+            </div>
+
+            <div class="text-p1">
+              <h3>Explore</h3>
+
+              <p>
+                Discover all your <br />
+                favourite Pokemon
+              </p>
+            </div>
+          </div>
+
+          <div id="box2">
+            <div class="green-leaf-p">
+              <img
+                id="green-leaf"
+                src="./leaf.png-removebg-preview.png"
+                alt="image not found"
+              />
+            </div>
+
+            <div class="text-p2">
+              <h3>Filter</h3>
+
+              <p>
+                Find Pokemon by <br />
+                types and abilities
+              </p>
+            </div>
+          </div>
+
+          <div id="box3">
+            <div class="star-p">
+              <img
+                id="star"
+                src="./Star--Streamline-Stickies.svg"
+                alt="image not found"
+              />
+            </div>
+
+            <div class="text-p3">
+              <h3>Collection</h3>
+
+              <p>
+                Save and manage <br />
+                your collection
+              </p>
+            </div>
+          </div>
+
+          <div id="box4">
+            <div class="stats-p">
+              <img
+                id="stats"
+                src="./Wave-Signal-Circle--Streamline-Core-Gradient.png"
+                alt="image not found"
+              />
+            </div>
+
+            <div class="text-p4">
+              <h3>Stats</h3>
+
+              <p>
+                Stats and learn <br />
+                about Pokemon
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- BOTTOM LAYER -->
+    <footer>
+      <div class="pokeball-p">
+        <img id="pokeball" src="./pokeball-removebg-preview.png" alt="" />
+      </div>
+
+      <p id="f-text">2026 Pokemon. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
